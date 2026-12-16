@@ -425,7 +425,7 @@ input[type="checkbox"] {
   border-radius: 8px;
   background: var(--superficie);
 }
-.fonti a { font-weight: 700; text-underline-offset: 3px; }
+.fonti a { display: flex; align-items: center; min-height: var(--tocco); font-weight: 700; text-underline-offset: 3px; }
 .disaccordi { display: grid; gap: 14px; }
 .disaccordi li { display: grid; gap: 6px; }
 .disaccordi .disaccordo { color: var(--oro); }
