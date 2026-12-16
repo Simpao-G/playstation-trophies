@@ -168,3 +168,273 @@ button, input { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Pagina del gioco ---------- */
+
+.pagina-gioco { display: grid; gap: 18px; }
+
+.testata {
+  display: grid;
+  grid-template-columns: var(--tocco) 1fr auto;
+  align-items: center;
+  gap: 8px;
+}
+.testata h1 {
+  font-size: var(--t-medio);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+.indietro {
+  display: grid;
+  place-items: center;
+  width: var(--tocco);
+  height: var(--tocco);
+  margin-left: -10px;
+  font-size: var(--t-grande);
+  text-decoration: none;
+  color: var(--testo-tenue);
+}
+.testata-perc {
+  display: grid;
+  gap: 4px;
+  justify-items: end;
+  font-weight: 800;
+  font-size: var(--t-medio);
+}
+.testata-perc .barra { width: 72px; }
+
+.tenue { color: var(--testo-tenue); }
+
+/* Riepilogo e prima volta */
+.prima-volta { display: grid; gap: 18px; max-width: 560px; }
+.riepilogo {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border-radius: var(--raggio);
+  background: var(--superficie);
+  border: 1px solid var(--bordo);
+}
+.riepilogo-partite { font-size: var(--t-medio); font-weight: 800; }
+.riepilogo-nota { color: var(--avviso); }
+.scelta { display: grid; gap: 10px; }
+
+/* Pulsanti */
+.fatto, .secondario, .annulla, .piu-info {
+  min-height: var(--tocco);
+  border-radius: var(--raggio);
+  border: 0;
+  cursor: pointer;
+  font-weight: 800;
+}
+.fatto {
+  min-height: 56px;
+  padding: 0 22px;
+  background: var(--platino);
+  color: var(--inchiostro);
+  font-size: var(--t-medio);
+}
+.fatto:active { transform: translateY(1px); }
+.secondario {
+  min-height: 56px;
+  background: transparent;
+  border: 1px solid var(--bordo);
+  color: var(--testo);
+  font-size: var(--t-base);
+}
+.secondario:disabled { color: var(--testo-tenue); border-style: dashed; cursor: not-allowed; }
+
+/* La lastra di platino: il passo da fare adesso */
+.ora {
+  display: grid;
+  gap: 14px;
+  padding: 18px 18px 16px;
+  border-radius: 16px;
+  background: linear-gradient(165deg, #f2f7fb 0%, var(--platino) 45%, var(--platino-ombra) 100%);
+  color: var(--inchiostro);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 12px 30px -18px rgba(0, 0, 0, 0.8);
+}
+.ora a { color: var(--inchiostro); }
+.ora-titolo { font-size: var(--t-piccolo); font-weight: 800; color: #4d5b77; }
+.ora-passo { display: grid; gap: 12px; animation: entra 220ms ease-out; }
+@keyframes entra {
+  from { opacity: 0.3; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.ora-dove { font-size: var(--t-piccolo); font-weight: 700; color: #4d5b77; font-variant-numeric: tabular-nums; }
+.ora-testo { font-size: 1.5rem; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; }
+.ora-avviso {
+  padding: 10px 12px;
+  border-left: 4px solid var(--avviso-su-platino);
+  border-radius: 6px;
+  background: rgba(154, 38, 23, 0.09);
+  color: var(--avviso-su-platino);
+  font-weight: 700;
+}
+.ora-avviso::before { content: "⚠ "; }
+.ora-trofei { display: grid; gap: 8px; }
+.ora-trofei li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; }
+.ora-trofei .metallo { margin-top: 3px; }
+.ora-info { display: grid; gap: 8px; justify-items: start; }
+.piu-info {
+  padding: 0 4px;
+  background: transparent;
+  color: var(--inchiostro);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ora-dettagli { line-height: 1.5; }
+.ora-azioni { display: flex; justify-content: flex-end; align-items: center; gap: 10px; }
+.ora .fatto { background: var(--inchiostro); color: var(--platino); min-width: 150px; }
+.annulla { padding: 0 14px; background: transparent; color: var(--inchiostro); }
+
+.prossimo { color: var(--avviso); font-weight: 700; padding: 0 4px; }
+
+/* Disaccordo tra fonti */
+.disaccordo {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px dashed currentColor;
+  border-radius: 8px;
+}
+.disaccordo-titolo { font-weight: 800; }
+.disaccordo ul { display: grid; gap: 4px; }
+.disaccordo a { text-underline-offset: 2px; }
+
+/* Trofei: nome, metallo, etichette */
+.nome-trofeo { display: grid; gap: 1px; text-align: left; }
+.nome-trofeo .nome { font-weight: 700; }
+.nome-trofeo .descrizione { font-size: 0.9375rem; opacity: 0.8; }
+button.nome-trofeo {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  min-height: var(--tocco);
+  align-content: center;
+}
+button.nome-trofeo .nome { text-decoration: underline dotted; text-underline-offset: 3px; }
+
+.metallo {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25) inset;
+}
+.metallo-platino { background: radial-gradient(circle at 35% 30%, #ffffff, #a9bccc 75%); }
+.metallo-oro { background: radial-gradient(circle at 35% 30%, #fff1c2, var(--oro) 70%); }
+.metallo-argento { background: radial-gradient(circle at 35% 30%, #ffffff, var(--argento) 70%); }
+.metallo-bronzo { background: radial-gradient(circle at 35% 30%, #f6d2b4, var(--bronzo) 70%); }
+
+/* Schede */
+.schede {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--superficie);
+}
+.schede button {
+  min-height: var(--tocco);
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--testo-tenue);
+  font-weight: 700;
+  cursor: pointer;
+}
+.schede button[aria-selected="true"] { background: var(--superficie-2); color: var(--testo); box-shadow: 0 -2px 0 var(--platino) inset; }
+.pannello { padding-top: 14px; }
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--platino);
+  flex: none;
+}
+
+/* Elenco passi */
+.elenco-passi { display: grid; gap: 18px; }
+.fase { display: grid; gap: 8px; }
+.fase h3 { font-size: var(--t-piccolo); color: var(--testo-tenue); font-weight: 700; }
+.fase ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.riga-passo label {
+  display: grid;
+  grid-template-columns: 22px 2ch 1fr;
+  gap: 12px;
+  align-items: start;
+  min-height: 48px;
+  padding: 12px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.riga-passo input { margin-top: 1px; }
+.riga-passo-num { color: var(--testo-tenue); text-align: right; }
+.riga-passo.attuale label { background: var(--superficie-2); box-shadow: 3px 0 0 var(--platino) inset; }
+.riga-passo.completato .riga-passo-testo { color: var(--testo-tenue); }
+.segno-avviso { color: var(--avviso); }
+
+/* Elenco trofei */
+.elenco-trofei { display: grid; gap: 10px; }
+.filtro {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tocco);
+  justify-self: start;
+  cursor: pointer;
+  color: var(--testo-tenue);
+}
+.elenco-trofei ul { display: grid; gap: 2px; }
+.riga-trofeo {
+  display: grid;
+  grid-template-columns: 22px 16px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--superficie);
+}
+.riga-trofeo input, .riga-trofeo .metallo { margin-top: 2px; }
+.riga-trofeo.preso .nome-trofeo { opacity: 0.55; }
+.riga-trofeo-testo { display: grid; gap: 6px; }
+.etichette { display: flex; flex-wrap: wrap; gap: 6px; }
+.etichetta {
+  font-size: var(--t-piccolo);
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--bordo);
+  color: var(--testo-tenue);
+}
+.etichetta.mancabile { border-color: var(--avviso); color: var(--avviso); }
+
+/* Fonti */
+.elenco-fonti { display: grid; gap: 22px; }
+.elenco-fonti section { display: grid; gap: 8px; }
+.elenco-fonti h3 { font-size: var(--t-base); font-weight: 800; }
+.fonti { display: grid; gap: 2px; }
+.fonti li {
+  display: grid;
+  gap: 2px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--superficie);
+}
+.fonti a { font-weight: 700; text-underline-offset: 3px; }
+.disaccordi { display: grid; gap: 14px; }
+.disaccordi li { display: grid; gap: 6px; }
+.disaccordi .disaccordo { color: var(--oro); }
+.disaccordi .disaccordo a, .disaccordi .disaccordo span { color: var(--testo); }
+
+/* Due colonne su schermi larghi (iPad in orizzontale) */
+.in-corso { display: grid; gap: 18px; }
+.colonna-ora { display: grid; gap: 10px; align-content: start; }
+@media (min-width: 900px) {
+  .in-corso { grid-template-columns: minmax(360px, 5fr) 7fr; align-items: start; gap: 28px; }
+  .colonna-ora { position: sticky; top: max(16px, env(safe-area-inset-top)); }
+}
