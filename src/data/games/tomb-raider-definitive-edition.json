@@ -1,0 +1,262 @@
+{
+  "id": "tomb-raider-definitive-edition",
+  "titolo": "Tomb Raider: Definitive Edition",
+  "alias": ["Tomb Raider 2013", "Tomb Raider DE"],
+  "piattaforma": "PS4",
+  "aggiornata": "2026-12-16",
+  "riepilogo": {
+    "partiteNecessarie": 1,
+    "ore": "15 (solo storia)",
+    "difficolta": "non indicata dalle fonti",
+    "note": "15 trofei richiedono il multiplayer online: non ho potuto verificare se i server sono ancora attivi."
+  },
+  "fonti": [
+    { "id": "pp", "nome": "PowerPyx – Tomb Raider Trophy Guide (2013)", "url": "https://www.powerpyx.com/guides/tomb_raider.html", "consultata": "2026-12-16" },
+    { "id": "st-trofei", "nome": "tombraiders.net (Stella) – Elenco trofei", "url": "https://tombraiders.net/stella/walks/TR9walk/trophies.html", "consultata": "2026-12-16" },
+    { "id": "st-100", "nome": "tombraiders.net (Stella) – Guida al 100%", "url": "https://tombraiders.net/stella/walks/TR9walk/100-percent.html", "consultata": "2026-12-16" },
+    { "id": "st-villaggio-1", "nome": "tombraiders.net (Stella) – Villaggio di montagna, parte 1", "url": "https://tombraiders.net/stella/walks/TR9walk/05-mountain-village.html", "consultata": "2026-12-16" },
+    { "id": "st-villaggio-2", "nome": "tombraiders.net (Stella) – Villaggio di montagna, parte 2", "url": "https://tombraiders.net/stella/walks/TR9walk/10-mountain-village-2.html", "consultata": "2026-12-16" },
+    { "id": "st-shantytown-1", "nome": "tombraiders.net (Stella) – Shantytown, parte 1", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-1.html", "consultata": "2026-12-16" },
+    { "id": "st-shantytown-2", "nome": "tombraiders.net (Stella) – Shantytown, parte 2", "url": "https://tombraiders.net/stella/walks/TR9walk/15-shantytown-2.html", "consultata": "2026-12-16" },
+    { "id": "st-spiaggia-1", "nome": "tombraiders.net (Stella) – Spiaggia del naufragio, parte 1", "url": "https://tombraiders.net/stella/walks/TR9walk/22-shipwreck-beach-1.html", "consultata": "2026-12-16" },
+    { "id": "st-spiaggia-2", "nome": "tombraiders.net (Stella) – Spiaggia del naufragio, parte 2", "url": "https://tombraiders.net/stella/walks/TR9walk/24-shipwreck-beach-2.html", "consultata": "2026-12-16" }
+  ],
+  "trofei": [
+    { "id": "true-survivor", "nome": "True Survivor", "descrizione": "Ottieni tutti gli altri trofei.", "tipo": "platino" },
+
+    { "id": "bookworm", "nome": "Bookworm", "descrizione": "Trova il 25% dei documenti.", "tipo": "bronzo" },
+    { "id": "historian", "nome": "Historian", "descrizione": "Trova il 75% dei documenti.", "tipo": "bronzo" },
+    { "id": "relic-hunter", "nome": "Relic Hunter", "descrizione": "Raccogli il 25% delle reliquie.", "tipo": "bronzo" },
+    { "id": "archaeologist", "nome": "Archaeologist", "descrizione": "Raccogli il 75% delle reliquie.", "tipo": "bronzo" },
+    { "id": "looking-for-trouble", "nome": "Looking for Trouble", "descrizione": "Trova il 25% delle cache GPS.", "tipo": "bronzo" },
+    { "id": "bag-full-o-cache", "nome": "Bag Full O' Cache", "descrizione": "Trova il 75% delle cache GPS.", "tipo": "bronzo" },
+    { "id": "no-stone-left-unturned", "nome": "No Stone Left Unturned", "descrizione": "Trova tutti i documenti, le reliquie e le cache GPS.", "tipo": "oro" },
+    { "id": "scrounger", "nome": "Scrounger", "descrizione": "Raccogli 5000 rottami in totale.", "tipo": "bronzo" },
+    { "id": "picky", "nome": "Picky", "descrizione": "Saccheggia 200 nemici.", "tipo": "bronzo" },
+    { "id": "clever-girl", "nome": "Clever Girl", "descrizione": "Compra tutte le abilità di una categoria.", "tipo": "argento" },
+    { "id": "lethal", "nome": "Lethal", "descrizione": "Compra tutte le abilità di tutte le categorie.", "tipo": "argento" },
+    { "id": "now-were-getting-serious", "nome": "Now We're Getting Serious", "descrizione": "Potenzia al massimo un'arma.", "tipo": "bronzo" },
+    { "id": "the-professional", "nome": "The Professional", "descrizione": "Potenzia al massimo tutte le armi.", "tipo": "argento" },
+    { "id": "big-game-hunter", "nome": "Big Game Hunter", "descrizione": "Uccidi e saccheggia 10 animali grandi.", "tipo": "bronzo" },
+    { "id": "tastes-like-chicken", "nome": "Tastes Like Chicken!", "descrizione": "Uccidi e saccheggia 10 animali piccoli.", "tipo": "bronzo" },
+    { "id": "feather-duster", "nome": "Feather Duster", "descrizione": "Uccidi e saccheggia 10 animali volanti.", "tipo": "bronzo" },
+    { "id": "sharp-shooter", "nome": "Sharp Shooter", "descrizione": "50 uccisioni con colpo alla testa nella campagna.", "tipo": "bronzo" },
+    { "id": "predator", "nome": "Predator", "descrizione": "Uccidi 50 nemici con l'arco.", "tipo": "bronzo" },
+    { "id": "equalizer", "nome": "Equalizer", "descrizione": "Uccidi 75 nemici con il fucile.", "tipo": "bronzo" },
+    { "id": "widowmaker", "nome": "Widowmaker", "descrizione": "Uccidi 40 nemici con lo shotgun.", "tipo": "bronzo" },
+    { "id": "gunslinger", "nome": "Gunslinger", "descrizione": "Uccidi 35 nemici con la pistola.", "tipo": "bronzo" },
+    { "id": "epic-fumble", "nome": "Epic Fumble", "descrizione": "Fai cadere la dinamite a un nemico in modo che uccida due persone.", "tipo": "bronzo", "mancabile": true, "recupero": "Secondo PowerPyx non si recupera in questa partita: serve una nuova partita fino a Shantytown." },
+    { "id": "get-over-here", "nome": "Get Over Here!", "descrizione": "Tira giù da un bordo 5 nemici con la corda.", "tipo": "bronzo" },
+    { "id": "opportunist", "nome": "Opportunist", "descrizione": "Uccidi 25 nemici che non ti hanno visto.", "tipo": "bronzo" },
+    { "id": "down-and-dirty", "nome": "Down and Dirty", "descrizione": "Esegui 15 finisher.", "tipo": "bronzo" },
+    { "id": "deadeye", "nome": "Deadeye", "descrizione": "Abbatti 10 nemici mentre scendono in tirolese.", "tipo": "bronzo" },
+    { "id": "former-adventurer", "nome": "Former Adventurer", "descrizione": "Metti fuori combattimento 25 nemici con schivata e contrattacco.", "tipo": "bronzo" },
+    { "id": "one-smart-cookie", "nome": "One Smart Cookie", "descrizione": "Completa una tomba opzionale.", "tipo": "bronzo" },
+    { "id": "intellectually-superior", "nome": "Intellectually Superior", "descrizione": "Completa tutte le tombe opzionali.", "tipo": "oro" },
+    { "id": "unfinished-business", "nome": "Unfinished Business", "descrizione": "Completa una sfida.", "tipo": "bronzo" },
+    { "id": "inconceivable", "nome": "Inconceivable!", "descrizione": "Completa tutte le sfide.", "tipo": "argento" },
+    { "id": "a-survivor-is-born", "nome": "A Survivor Is Born", "descrizione": "Finisci il gioco.", "tipo": "argento" },
+
+    { "id": "boom-goes-the-dynamite", "nome": "Boom Goes the Dynamite", "descrizione": "Colpisci in volo un candelotto di dinamite.", "tipo": "bronzo", "nascosto": true, "mancabile": true, "recupero": "Secondo PowerPyx non si recupera in questa partita: serve una nuova partita fino a Shantytown." },
+    { "id": "crab-cakes", "nome": "Crab Cakes", "descrizione": "Uccidi il granchio FeeFee.", "tipo": "bronzo", "nascosto": true },
+    { "id": "chatterbox", "nome": "Chatterbox", "descrizione": "Completa tutte le conversazioni con l'equipaggio dell'Endurance.", "tipo": "bronzo", "nascosto": true, "mancabile": true, "recupero": "Non si recupera in questa partita: serve una nuova partita, parlando con tutti fin dall'inizio." },
+
+    { "id": "adventurer", "nome": "Adventurer", "descrizione": "Finisci una partita in ogni modalità multiplayer.", "tipo": "bronzo", "online": true },
+    { "id": "artilleryman", "nome": "Artilleryman", "descrizione": "Uccidi 20 giocatori con una torretta.", "tipo": "bronzo", "online": true },
+    { "id": "down-boy", "nome": "Down Boy!", "descrizione": "Uccidi un nemico mentre scende in tirolese.", "tipo": "bronzo", "online": true },
+    { "id": "entrapment", "nome": "Entrapment", "descrizione": "Intrappola un nemico.", "tipo": "bronzo", "online": true },
+    { "id": "escapist", "nome": "Escapist", "descrizione": "Sopravvivi a 10 esplosioni.", "tipo": "bronzo", "online": true },
+    { "id": "good-samaritan", "nome": "Good Samaritan", "descrizione": "Rianima un compagno di squadra.", "tipo": "bronzo", "online": true },
+    { "id": "im-all-that", "nome": "I'm All That!", "descrizione": "Vinci una partita classificata in ogni modalità.", "tipo": "argento", "online": true },
+    { "id": "sole-survivor", "nome": "Sole Survivor", "descrizione": "Resta l'unico sopravvissuto della tua squadra.", "tipo": "bronzo", "online": true },
+    { "id": "lights-out", "nome": "Lights Out", "descrizione": "Uccidi 10 nemici in mischia.", "tipo": "bronzo", "online": true },
+    { "id": "master-blaster", "nome": "Master Blaster", "descrizione": "Uccidi due nemici con un solo esplosivo.", "tipo": "bronzo", "online": true },
+    { "id": "monkey-around", "nome": "Monkey Around", "descrizione": "Sopravvivi 3 volte usando la risalita con la corda.", "tipo": "bronzo", "online": true },
+    { "id": "narcissistic", "nome": "Narcissistic", "descrizione": "Compra un nuovo personaggio.", "tipo": "bronzo", "online": true },
+    { "id": "on-my-way-up", "nome": "On My Way Up", "descrizione": "Raggiungi il livello 10.", "tipo": "bronzo", "online": true },
+    { "id": "shopaholic", "nome": "Shopaholic", "descrizione": "Compra tutti i potenziamenti e tutti i personaggi.", "tipo": "bronzo", "online": true },
+    { "id": "true-commitment", "nome": "True Commitment", "descrizione": "Raggiungi il livello 60.", "tipo": "argento", "online": true }
+  ],
+  "fasi": [
+    {
+      "id": "fase-storia",
+      "titolo": "Fase 1: storia, attento ai mancabili",
+      "passi": [
+        {
+          "id": "inizia",
+          "testo": "Inizia la storia ed esplora quanto vuoi: quello che salti si recupera dopo il finale.",
+          "dettagli": "Solo pochi trofei si perdono per strada. I prossimi passi te li segnalano al momento giusto.",
+          "trofei": [],
+          "fonti": ["st-100", "st-villaggio-1"]
+        },
+        {
+          "id": "whitman",
+          "testo": "Quando ritrovi Whitman, parlagli ogni volta che puoi, finché non ha più niente da dire.",
+          "avviso": "Mancabile (Chatterbox): una conversazione saltata non si recupera in questa partita.",
+          "trofei": [],
+          "fonti": ["pp", "st-trofei"],
+          "disaccordo": [
+            { "testo": "Contano anche due chiacchierate con Whitman: prima e dopo la raccolta dei 50 rottami.", "fonte": "pp" },
+            { "testo": "La chiacchierata con Whitman nella Foresta costiera non serve per il trofeo.", "fonte": "st-trofei" }
+          ],
+          "dettagli": "Nel dubbio parla con Whitman: non costa nulla."
+        },
+        {
+          "id": "roth-1",
+          "testo": "Villaggio di montagna, dopo i lupi: parla con Roth finché non ha più battute, prima di provare l'attrezzatura nuova.",
+          "avviso": "Mancabile (Chatterbox): a conversazione finita compare l'icona «TR» di salvataggio.",
+          "trofei": [],
+          "fonti": ["pp", "st-villaggio-1"]
+        },
+        {
+          "id": "roth-2",
+          "testo": "Secondo passaggio al villaggio, con le frecce con corda: parla di nuovo con Roth prima di usare la tirolese.",
+          "avviso": "Mancabile (Chatterbox).",
+          "trofei": [],
+          "fonti": ["pp", "st-villaggio-2"]
+        },
+        {
+          "id": "dinamite-in-volo",
+          "testo": "Shantytown, scontro con i lanciatori di dinamite: colpisci un candelotto in volo. Lo shotgun funziona bene.",
+          "avviso": "Mancabile secondo PowerPyx: fallo adesso.",
+          "dettagli": "Se Lara muore, lo scontro riparte da capo e puoi riprovare. Appena hai il trofeo, ricarica invece di finire i nemici: riparti con tutte le munizioni.",
+          "trofei": ["boom-goes-the-dynamite"],
+          "fonti": ["pp", "st-shantytown-2"]
+        },
+        {
+          "id": "dinamite-caduta",
+          "testo": "Sempre a Shantytown: spara a un dinamitardo (casco giallo) mentre lancia, così l'esplosione uccide due nemici.",
+          "avviso": "Mancabile secondo PowerPyx: fallo adesso.",
+          "trofei": ["epic-fumble"],
+          "fonti": ["pp", "st-shantytown-2"]
+        },
+        {
+          "id": "spiaggia-barca",
+          "testo": "Spiaggia del naufragio, prima di lasciare la barca: parla con Sam, Reyes e Jonah fino alla fine.",
+          "avviso": "Mancabile (Chatterbox).",
+          "trofei": [],
+          "fonti": ["pp", "st-spiaggia-1"]
+        },
+        {
+          "id": "spiaggia-gone-missing",
+          "testo": "Missione «Gone Missing»: parla ancora con Jonah, Sam, Whitman e Reyes (sulla barca) finché non hanno più battute.",
+          "avviso": "Mancabile (Chatterbox).",
+          "trofei": [],
+          "fonti": ["pp", "st-spiaggia-1"]
+        },
+        {
+          "id": "granchio",
+          "testo": "Scendi in spiaggia e spara a un granchio qualsiasi.",
+          "dettagli": "Se non ne vedi, torna al campo e riprova dopo un minuto.",
+          "trofei": ["crab-cakes"],
+          "fonti": ["pp", "st-spiaggia-1"]
+        },
+        {
+          "id": "spiaggia-ritorno",
+          "testo": "Di nuovo alla spiaggia, dopo la nave Endurance: parla con Jonah, Whitman e Reyes. Sam dorme, lei non serve.",
+          "avviso": "Mancabile: è l'ultima serie di conversazioni per Chatterbox.",
+          "trofei": ["chatterbox"],
+          "fonti": ["pp", "st-spiaggia-2"]
+        },
+        {
+          "id": "finale",
+          "testo": "Finisci la storia.",
+          "dettagli": "Dopo il finale scegli «Continua»: riparti nella Foresta costiera e con il viaggio rapido torni in quasi tutte le zone.",
+          "trofei": ["a-survivor-is-born"],
+          "fonti": ["st-100"]
+        }
+      ]
+    },
+    {
+      "id": "fase-pulizia",
+      "titolo": "Fase 2: dopo la storia, completa tutto",
+      "passi": [
+        {
+          "id": "cartografia",
+          "testo": "Compra l'abilità Cartografia (Sopravvivenza, livello III): mostra sulla mappa tombe e mappe del tesoro.",
+          "dettagli": "Le mappe del tesoro segnano documenti, reliquie e cache GPS sulla mappa del gioco: metti un segnalino e vai dritto.",
+          "trofei": [],
+          "fonti": ["pp"]
+        },
+        {
+          "id": "tombe",
+          "testo": "Completa le 7 tombe opzionali: ognuna è un piccolo enigma con un forziere in fondo.",
+          "dettagli": "La tomba a pagamento «Tomb of the Lost Adventurer» non serve.",
+          "trofei": ["one-smart-cookie", "intellectually-superior"],
+          "fonti": ["pp", "st-100"]
+        },
+        {
+          "id": "sfide",
+          "testo": "Completa le 13 sfide: in ogni zona trova o distruggi da 4 a 10 oggetti.",
+          "dettagli": "Il gioco salva a ogni oggetto raccolto. La mappa del gioco non mostra gli oggetti delle sfide: usa le mappe delle fonti.",
+          "trofei": ["unfinished-business", "inconceivable"],
+          "fonti": ["pp", "st-100"]
+        },
+        {
+          "id": "collezionabili",
+          "testo": "Raccogli tutto: 54 documenti, 42 reliquie, 75 cache GPS e 14 mappe del tesoro (7 te le danno le tombe).",
+          "dettagli": "Sulla mappa ogni zona mostra la sua percentuale. Il Bunker sulla scogliera non ha un campo: ci arrivi a piedi dalla Spiaggia del naufragio.",
+          "trofei": ["bookworm", "historian", "relic-hunter", "archaeologist", "looking-for-trouble", "bag-full-o-cache", "no-stone-left-unturned"],
+          "fonti": ["st-100", "pp"]
+        },
+        {
+          "id": "caccia",
+          "testo": "Caccia e raccogli: 10 animali grandi, 10 piccoli e 10 volatili.",
+          "dettagli": "Alla Spiaggia del naufragio ci sono cinghiali, gabbiani e granchi, e dopo un po' ricompaiono.",
+          "trofei": ["big-game-hunter", "tastes-like-chicken", "feather-duster"],
+          "fonti": ["st-trofei", "st-spiaggia-1", "st-spiaggia-2"]
+        },
+        {
+          "id": "combattimento",
+          "testo": "Finisci i contatori di combattimento: colpi alla testa, uccisioni per arma, finisher, saccheggi. L'elenco è nella scheda Trofei.",
+          "dettagli": "Arco, fucile e shotgun arrivano quasi da soli; la pistola va usata apposta. I nemici ricompaiono per esempio al campo del mulino di Shantytown.",
+          "trofei": ["sharp-shooter", "predator", "equalizer", "widowmaker", "gunslinger", "get-over-here", "opportunist", "down-and-dirty", "deadeye", "former-adventurer", "picky", "scrounger"],
+          "fonti": ["st-trofei", "st-shantytown-1", "st-100"]
+        },
+        {
+          "id": "potenziamenti",
+          "testo": "Compra tutte le abilità e potenzia al massimo tutte le armi.",
+          "dettagli": "Se ti mancano punti esperienza o rottami, caccia animali e combatti i nemici che ricompaiono.",
+          "trofei": ["clever-girl", "lethal", "now-were-getting-serious", "the-professional"],
+          "fonti": ["st-100"]
+        }
+      ]
+    },
+    {
+      "id": "fase-online",
+      "titolo": "Fase 3: multiplayer online",
+      "passi": [
+        {
+          "id": "mp-modalita",
+          "testo": "Gioca una partita completa in ogni modalità multiplayer.",
+          "trofei": ["adventurer"],
+          "fonti": ["st-trofei"]
+        },
+        {
+          "id": "mp-vittorie",
+          "testo": "Vinci una partita classificata in ogni modalità.",
+          "trofei": ["im-all-that"],
+          "fonti": ["st-trofei"]
+        },
+        {
+          "id": "mp-imprese",
+          "testo": "Fai le imprese online: torretta, trappola, mischia, esplosivi, rianimazione e altre. L'elenco è nella scheda Trofei.",
+          "trofei": ["artilleryman", "down-boy", "entrapment", "escapist", "good-samaritan", "sole-survivor", "lights-out", "master-blaster", "monkey-around"],
+          "fonti": ["st-trofei"]
+        },
+        {
+          "id": "mp-acquisti",
+          "testo": "Compra un personaggio nuovo, poi tutti i potenziamenti e tutti i personaggi.",
+          "trofei": ["narcissistic", "shopaholic"],
+          "fonti": ["st-trofei"]
+        },
+        {
+          "id": "mp-livelli",
+          "testo": "Sali al livello 10 e poi al livello 60 del multiplayer.",
+          "trofei": ["on-my-way-up", "true-commitment"],
+          "fonti": ["st-trofei"]
+        }
+      ]
+    }
+  ]
+}
