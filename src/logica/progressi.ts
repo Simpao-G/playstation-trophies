@@ -8,6 +8,8 @@ export type ProgressiGioco = {
   passiFatti: string[];
   trofeiPresi: string[];
   modificato: string;
+  // Per ogni passo segnato: i trofei che quel tocco ha spuntato (non quelli già presi a mano).
+  aggiunti?: Record<string, string[]>;
 };
 
 // Progressi di tutti i giochi, per id del gioco.
@@ -19,22 +21,29 @@ export function nuoviProgressi(modalita: Modalita, ora?: Date): ProgressiGioco {
   return { modalita, passiFatti: [], trofeiPresi: [], modificato: adesso(ora) };
 }
 
-// Segna un passo come fatto (con i suoi trofei) oppure, se è già fatto, lo toglie (con i suoi trofei).
+// Segna un passo come fatto (con i suoi trofei) oppure, se è già fatto, lo toglie:
+// in quel caso toglie solo i trofei che aveva spuntato lui, non quelli presi a mano.
 export function segnaPasso(g: Gioco, p: ProgressiGioco, passoId: string, ora?: Date): ProgressiGioco {
   const passo = passiInOrdine(g).find((x) => x.passo.id === passoId)?.passo;
   const trofeiDelPasso = passo?.trofei ?? [];
   if (p.passiFatti.includes(passoId)) {
+    // Progressi salvati prima di questa versione: non sappiamo cosa aveva aggiunto, togliamo tutti i suoi.
+    const daTogliere = p.aggiunti?.[passoId] ?? trofeiDelPasso;
+    const { [passoId]: _tolto, ...altri } = p.aggiunti ?? {};
     return {
       ...p,
       passiFatti: p.passiFatti.filter((id) => id !== passoId),
-      trofeiPresi: p.trofeiPresi.filter((id) => !trofeiDelPasso.includes(id)),
+      trofeiPresi: p.trofeiPresi.filter((id) => !daTogliere.includes(id)),
+      aggiunti: altri,
       modificato: adesso(ora),
     };
   }
+  const nuovi = trofeiDelPasso.filter((id) => !p.trofeiPresi.includes(id));
   return {
     ...p,
     passiFatti: [...p.passiFatti, passoId],
-    trofeiPresi: [...p.trofeiPresi, ...trofeiDelPasso.filter((id) => !p.trofeiPresi.includes(id))],
+    trofeiPresi: [...p.trofeiPresi, ...nuovi],
+    aggiunti: { ...p.aggiunti, [passoId]: nuovi },
     modificato: adesso(ora),
   };
 }

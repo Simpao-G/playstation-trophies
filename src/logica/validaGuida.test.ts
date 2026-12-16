@@ -17,6 +17,16 @@ describe("validaGuida", () => {
     expect(validaGuida(giocoProva)).toEqual([]);
   });
 
+  test("il nome di un trofeo nascosto non compare nei passi", () => {
+    const errori = conModifica((g) => { passo(g, "p2").avviso = "Mancabile (secret ending)."; });
+    expect(errori.some((e) => e.includes("p2") && e.includes("t2"))).toBe(true);
+  });
+
+  test("il nome di un trofeo nascosto non compare nel disaccordo", () => {
+    const errori = conModifica((g) => { passo(g, "p2").disaccordo![0].testo = "Serve per Secret Ending."; });
+    expect(errori.some((e) => e.includes("p2") && e.includes("t2"))).toBe(true);
+  });
+
   test("testo oltre 140 caratteri", () => {
     const errori = conModifica((g) => { passo(g, "p1").testo = "a".repeat(141); });
     expect(errori.some((e) => e.includes("p1"))).toBe(true);

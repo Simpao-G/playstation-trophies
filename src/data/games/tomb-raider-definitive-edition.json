@@ -92,7 +92,7 @@
         {
           "id": "whitman",
           "testo": "Quando ritrovi Whitman, parlagli ogni volta che puoi, finché non ha più niente da dire.",
-          "avviso": "Mancabile (Chatterbox): una conversazione saltata non si recupera in questa partita.",
+          "avviso": "Mancabile: una conversazione saltata non si recupera in questa partita.",
           "trofei": [],
           "fonti": ["pp", "st-trofei"],
           "disaccordo": [
@@ -104,14 +104,14 @@
         {
           "id": "roth-1",
           "testo": "Villaggio di montagna, dopo i lupi: parla con Roth finché non ha più battute, prima di provare l'attrezzatura nuova.",
-          "avviso": "Mancabile (Chatterbox): a conversazione finita compare l'icona «TR» di salvataggio.",
+          "avviso": "Mancabile: a conversazione finita compare l'icona «TR» di salvataggio.",
           "trofei": [],
           "fonti": ["pp", "st-villaggio-1"]
         },
         {
           "id": "roth-2",
           "testo": "Secondo passaggio al villaggio, con le frecce con corda: parla di nuovo con Roth prima di usare la tirolese.",
-          "avviso": "Mancabile (Chatterbox).",
+          "avviso": "Mancabile: le conversazioni saltate non si recuperano in questa partita.",
           "trofei": [],
           "fonti": ["pp", "st-villaggio-2"]
         },
@@ -133,14 +133,14 @@
         {
           "id": "spiaggia-barca",
           "testo": "Spiaggia del naufragio, prima di lasciare la barca: parla con Sam, Reyes e Jonah fino alla fine.",
-          "avviso": "Mancabile (Chatterbox).",
+          "avviso": "Mancabile: le conversazioni saltate non si recuperano in questa partita.",
           "trofei": [],
           "fonti": ["pp", "st-spiaggia-1"]
         },
         {
           "id": "spiaggia-gone-missing",
           "testo": "Missione «Gone Missing»: parla ancora con Jonah, Sam, Whitman e Reyes (sulla barca) finché non hanno più battute.",
-          "avviso": "Mancabile (Chatterbox).",
+          "avviso": "Mancabile: le conversazioni saltate non si recuperano in questa partita.",
           "trofei": [],
           "fonti": ["pp", "st-spiaggia-1"]
         },
@@ -154,7 +154,7 @@
         {
           "id": "spiaggia-ritorno",
           "testo": "Di nuovo alla spiaggia, dopo la nave Endurance: parla con Jonah, Whitman e Reyes. Sam dorme, lei non serve.",
-          "avviso": "Mancabile: è l'ultima serie di conversazioni per Chatterbox.",
+          "avviso": "Mancabile: è l'ultima serie di conversazioni con l'equipaggio.",
           "trofei": ["chatterbox"],
           "fonti": ["pp", "st-spiaggia-2"]
         },

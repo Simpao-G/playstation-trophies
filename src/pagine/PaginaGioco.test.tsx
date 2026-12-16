@@ -73,6 +73,18 @@ test("percorso completo: fatto, annulla, nascosti, fine", async () => {
   expect(screen.queryByText(/Prossimo mancabile/)).toBeNull();
 });
 
+test("Annulla non cancella i trofei spuntati a mano", async () => {
+  const user = userEvent.setup();
+  render(<Prova iniziali={{ modalita: "zero", passiFatti: [], trofeiPresi: ["t3"], modificato: "" }} />);
+  expect(screen.getByText("25%")).toBeInTheDocument();
+  await user.click(scheda().getByRole("button", { name: "✓ Fatto" })); // p1 → t1
+  expect(screen.getByText("50%")).toBeInTheDocument();
+  await user.click(scheda().getByRole("button", { name: "✓ Fatto" })); // p2 per sbaglio
+  await user.click(scheda().getByRole("button", { name: "↩ Annulla" }));
+  expect(scheda().getByText("Nel capitolo 2 raccogli il diario.")).toBeInTheDocument();
+  expect(screen.getByText("50%")).toBeInTheDocument();
+});
+
 test("passi finiti con trofei ancora mancanti", async () => {
   const user = userEvent.setup();
   const iniziali: ProgressiGioco = {
@@ -111,12 +123,22 @@ test("scheda Trofei: spunta e filtro solo mancanti", async () => {
   ]);
   expect(elenco.getByText("Mancabile")).toBeInTheDocument();
   expect(elenco.getByText("Online")).toBeInTheDocument();
-  await user.click(elenco.getAllByRole("checkbox", { name: "Preso" })[0]);
+  await user.click(elenco.getByRole("checkbox", { name: "Preso: First" }));
   expect(screen.getByText("25%")).toBeInTheDocument();
   await user.click(screen.getByRole("checkbox", { name: "solo mancanti" }));
   const filtrato = within(screen.getByRole("list", { name: "Trofei" }));
   expect(filtrato.queryByText("First")).toBeNull();
   expect(filtrato.getByText("Missable")).toBeInTheDocument();
+});
+
+test("ogni spunta dei trofei dice quale trofeo è, senza svelare i nascosti", async () => {
+  const user = userEvent.setup();
+  render(<Prova iniziali={{ modalita: "zero", passiFatti: [], trofeiPresi: [], modificato: "" }} />);
+  await user.click(screen.getByRole("tab", { name: "Trofei" }));
+  const elenco = within(screen.getByRole("list", { name: "Trofei" }));
+  expect(elenco.getByRole("checkbox", { name: "Preso: Missable" })).toBeInTheDocument();
+  expect(elenco.getByRole("checkbox", { name: "Preso: trofeo nascosto" })).toBeInTheDocument();
+  expect(elenco.queryByRole("checkbox", { name: /Secret Ending/ })).toBeNull();
 });
 
 test("scheda Fonti: link, date e disaccordi", async () => {

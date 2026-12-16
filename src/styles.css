@@ -400,7 +400,16 @@ input[type="checkbox"] {
   border-radius: 8px;
   background: var(--superficie);
 }
-.riga-trofeo input, .riga-trofeo .metallo { margin-top: 2px; }
+.riga-trofeo .metallo { margin-top: 2px; }
+/* La casella è 22px, ma l'area da toccare è 44×44: sborda di 11px nel margine della riga. */
+.spunta-trofeo {
+  display: grid;
+  place-items: center;
+  width: var(--tocco);
+  height: var(--tocco);
+  margin: -9px -11px 0;
+  cursor: pointer;
+}
 .riga-trofeo.preso .nome-trofeo { opacity: 0.55; }
 .riga-trofeo-testo { display: grid; gap: 6px; }
 .etichette { display: flex; flex-wrap: wrap; gap: 6px; }

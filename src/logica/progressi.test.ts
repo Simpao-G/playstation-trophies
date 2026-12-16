@@ -34,6 +34,22 @@ describe("progressi", () => {
     expect(annullato.trofeiPresi).toEqual([]);
   });
 
+  test("togliere un passo lascia i trofei che erano già spuntati a mano", () => {
+    const aMano = segnaTrofeo(zero, "t3", ora);
+    const conP1 = segnaPasso(giocoProva, aMano, "p1", ora);
+    const conP2 = segnaPasso(giocoProva, conP1, "p2", ora); // t3 era già preso
+    const annullato = segnaPasso(giocoProva, conP2, "p2", ora);
+    expect(annullato.passiFatti).toEqual(["p1"]);
+    expect(annullato.trofeiPresi.sort()).toEqual(["t1", "t3"]);
+    expect(percentuale(giocoProva, annullato)).toBe(50);
+  });
+
+  test("progressi salvati prima di questa versione: togliere il passo toglie i suoi trofei", () => {
+    const vecchio = { modalita: "zero" as const, passiFatti: ["p1"], trofeiPresi: ["t1"], modificato: "" };
+    const annullato = segnaPasso(giocoProva, vecchio, "p1", ora);
+    expect(annullato.trofeiPresi).toEqual([]);
+  });
+
   test("segnaTrofeo spunta e toglie", () => {
     const una = segnaTrofeo(zero, "t4", ora);
     expect(una.trofeiPresi).toEqual(["t4"]);

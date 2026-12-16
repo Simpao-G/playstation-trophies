@@ -23,7 +23,15 @@ export function ElencoTrofei({ gioco, progressi, onSegna }: Props) {
           const preso = progressi.trofeiPresi.includes(t.id);
           return (
             <li key={t.id} className={`riga-trofeo${preso ? " preso" : ""}`}>
-              <input type="checkbox" aria-label="Preso" checked={preso} onChange={() => onSegna(t.id)} />
+              {/* Area da toccare di 44px attorno alla casella; il nome dei nascosti resta coperto. */}
+              <label className="spunta-trofeo">
+                <input
+                  type="checkbox"
+                  aria-label={`Preso: ${t.nascosto ? "trofeo nascosto" : t.nome}`}
+                  checked={preso}
+                  onChange={() => onSegna(t.id)}
+                />
+              </label>
               <Metallo tipo={t.tipo} />
               <span className="riga-trofeo-testo">
                 <NomeTrofeo trofeo={t} />
